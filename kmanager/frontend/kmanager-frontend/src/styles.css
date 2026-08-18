@@ -1,0 +1,6 @@
+@import "tailwindcss";
+@source "./app/**/*.{html,ts}";
+
+@theme {
+  --font-sans: 'Inter', ui-sans-serif, sans-serif;
+}

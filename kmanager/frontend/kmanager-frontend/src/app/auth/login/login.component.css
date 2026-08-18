@@ -1,0 +1,212 @@
+/* Estilos limpios y definitivos para el login profesional */
+.hero-bg {
+  background-image: url('/assets/hero-kmanager.jpg'), linear-gradient(135deg, #064e3b 0%, #0f172a 100%);
+  background-size: cover;
+  background-position: center;
+}
+
+.glass-card {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.login-container-wrapper {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: #1e293b;
+  background-image: linear-gradient(to bottom right, #0f172a, #1e293b);
+  box-sizing: border-box;
+}
+
+.login-main-card {
+  width: 100%;
+  max-width: 1200px;
+  height: 700px;
+  background-color: #ffffff;
+  border-radius: 2rem;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.login-left-section {
+  width: 40% !important;
+  min-width: 40% !important;
+  background-color: #ffffff !important;
+  padding: 2.5rem 3rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  height: 100% !important;
+  position: relative !important;
+  z-index: 10 !important;
+  box-sizing: border-box !important;
+}
+
+.login-right-section {
+  width: 60% !important;
+  min-width: 60% !important;
+  position: relative !important;
+  height: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  box-sizing: border-box !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+
+.login-right-section > div[class*="relative z-20"] {
+  position: relative !important;
+  z-index: 20 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  padding: 3rem !important;
+  width: 100% !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+  color: #ffffff !important;
+}
+
+.login-right-section h1 {
+  color: #ffffff !important;
+}
+
+.login-right-section p {
+  color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.login-right-section a {
+  color: #ffffff !important;
+  font-weight: 700;
+}
+
+/* Contenedor central del formulario izquierdo */
+.login-left-section > div:nth-child(2) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+/* Avatar circular del usuario */
+.login-left-section .rounded-full.bg-slate-100 {
+  width: 80px;
+  height: 80px;
+  min-width: 80px;
+  min-height: 80px;
+  border-radius: 9999px;
+  background-color: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #e2e8f0;
+  margin: 0 auto 2rem auto;
+}
+
+.login-left-section .rounded-full.bg-slate-100 svg {
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 40px !important;
+  min-height: 40px !important;
+  color: #94a3b8;
+}
+
+/* Campos de entrada e iconos */
+.login-left-section form .relative {
+  position: relative;
+  width: 100%;
+  margin-bottom: 1.25rem;
+}
+
+.login-left-section form .relative .absolute {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  padding-left: 1rem;
+  display: flex;
+  align-items: center;
+  pointer-events: none;
+}
+
+.login-left-section form .relative svg {
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  min-height: 20px !important;
+  color: #94a3b8;
+}
+
+.login-left-section input {
+  display: block;
+  width: 100%;
+  padding-left: 2.75rem;
+  padding-right: 1rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 9999px;
+  color: #0f172a;
+  font-size: 0.875rem;
+  font-weight: 500;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.login-left-section input:focus {
+  border-color: #10b981;
+}
+
+.login-left-section button[type="submit"] {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 0.75rem 1rem;
+  border: transparent;
+  border-radius: 9999px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #1e293b;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 0.5rem;
+}
+
+.login-left-section button[type="submit"]:hover {
+  background-color: #0f172a;
+}
+
+@media (max-width: 768px) {
+  .login-main-card {
+    flex-direction: column;
+    height: auto;
+  }
+  .login-left-section {
+    width: 100% !important;
+    padding: 2rem !important;
+  }
+  .login-right-section {
+    display: none !important;
+  }
+}
+
+
+
+
+
+
+
+
+
